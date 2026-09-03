@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e0b52cea-6e19-425b-b860-905091bb907f" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/makarchive.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/makarchive.iml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="HTML File" />
+        <option value="CSS File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2968981944464125E-13" />
+      <entry key="MS500" value="0.0026459472216511693" />
+      <entry key="S2" value="0.22689025666161677" />
+      <entry key="S5" value="0.5798395879443484" />
+      <entry key="S10" value="0.9577292357004321" />
+      <entry key="S30" value="2.055220206745285" />
+      <entry key="S60" value="3.5365333753719765" />
+      <entry key="M2" value="5.735021583900108" />
+      <entry key="M5" value="12.363697779284648" />
+      <entry key="M10" value="31.59152357689016" />
+      <entry key="M15" value="52.91532524299837" />
+      <entry key="M30" value="107.16075409595692" />
+      <entry key="H1" value="169.86982988125897" />
+      <entry key="H2" value="221.1944444251307" />
+      <entry key="H4" value="254.67492547224168" />
+      <entry key="D1" value="287.7400341277967" />
+      <entry key="W1" value="293.9487321821894" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000214152790228" />
+      <entry key="S5" value="1.0135609306466495" />
+      <entry key="S10" value="1.116451408950899" />
+      <entry key="S30" value="1.4883316982437391" />
+      <entry key="S60" value="1.6988073398610943" />
+      <entry key="M2" value="1.8359469899694922" />
+      <entry key="M5" value="1.9335117912035156" />
+      <entry key="M10" value="2.1121402559132307" />
+      <entry key="M15" value="2.544343189353551" />
+      <entry key="M30" value="4.214179296696381" />
+      <entry key="H1" value="6.447099012689284" />
+      <entry key="H2" value="8.31834005296559" />
+      <entry key="H4" value="9.538189012165935" />
+      <entry key="D1" value="10.737561759063322" />
+      <entry key="W1" value="10.96201966339476" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.0376777565703931E-12" />
+      <entry key="MS500" value="0.004702957227265412" />
+      <entry key="S2" value="0.41396611645566744" />
+      <entry key="S5" value="1.096016490498145" />
+      <entry key="S10" value="1.766711683220172" />
+      <entry key="S30" value="3.407505418443251" />
+      <entry key="S60" value="5.156025906124933" />
+      <entry key="M2" value="7.525361489935289" />
+      <entry key="M5" value="14.275385775435" />
+      <entry key="M10" value="33.68841440207043" />
+      <entry key="M15" value="55.44567204032804" />
+      <entry key="M30" value="111.36273972687238" />
+      <entry key="H1" value="176.30792454537198" />
+      <entry key="H2" value="229.50714832713814" />
+      <entry key="H4" value="264.20993818998573" />
+      <entry key="D1" value="298.47700883581285" />
+      <entry key="W1" value="304.91066645289857" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3Ik4BCTPJZgqENCBHnbAXmW4MQs" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/makarchive/resources/templates/resources" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="makarchive" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-821f704e66d9-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.9437.214" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e0b52cea-6e19-425b-b860-905091bb907f" name="Changes" comment="" />
+      <created>1788295099933</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1788295099933</updated>
+      <workItem from="1788295109365" duration="3613000" />
+      <workItem from="1788415399838" duration="1413000" />
+      <workItem from="1788464226382" duration="2223000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

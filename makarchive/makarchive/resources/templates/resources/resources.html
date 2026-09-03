@@ -1,0 +1,659 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MakArchive — Resources</title>
+
+    <link rel="stylesheet" href="{% static 'css/resources.css' %}">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+        <a href="#" class="brand">
+            <span class="brand-main">MakArchive</span>
+            <span class="brand-sub">MAKCS</span>
+        </a>
+
+        <div class="nav-search">
+            <span class="search-icon">⌕</span>
+
+            <input
+                type="search"
+                placeholder="Search papers, tests, notes..."
+            >
+
+            <kbd>⌘ K</kbd>
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="#" class="active">
+                Resources
+            </a>
+
+            <a href="#">
+                Courses
+            </a>
+
+            <a href="#">
+                Contribute
+            </a>
+
+        </nav>
+
+        <button class="profile-button">
+            W
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- MAIN -->
+
+<main class="page">
+
+    <!-- PAGE HEADER -->
+
+    <section class="page-header">
+
+        <div>
+
+            <div class="breadcrumb">
+                MakArchive
+                <span>/</span>
+                Resources
+            </div>
+
+            <h1>
+                Academic resources
+            </h1>
+
+            <p>
+                Past papers, tests, examinations and notes
+                contributed by the Makerere student community.
+            </p>
+
+        </div>
+
+        <button class="upload-button">
+            + Upload resource
+        </button>
+
+    </section>
+
+
+    <!-- FILTER BAR -->
+
+    <section class="resource-toolbar">
+
+        <div class="filters">
+
+            <button class="filter active">
+                All
+            </button>
+
+            <button class="filter">
+                Past Papers
+            </button>
+
+            <button class="filter">
+                Tests
+            </button>
+
+            <button class="filter">
+                Examinations
+            </button>
+
+            <button class="filter">
+                Notes
+            </button>
+
+        </div>
+
+        <div class="sort">
+
+            <span>Sort by</span>
+
+            <button class="sort-button">
+                Newest
+                <span>⌄</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESOURCE AREA -->
+
+    <section class="resource-layout">
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-section">
+
+                <div class="sidebar-title">
+                    COURSE
+                </div>
+
+                <a href="#" class="sidebar-link active">
+                    All courses
+                    <span>128</span>
+                </a>
+
+                <a href="#" class="sidebar-link">
+                    CSC 1103
+                    <span>24</span>
+                </a>
+
+                <a href="#" class="sidebar-link">
+                    CSC 1104
+                    <span>19</span>
+                </a>
+
+                <a href="#" class="sidebar-link">
+                    CSC 1105
+                    <span>17</span>
+                </a>
+
+                <a href="#" class="sidebar-link">
+                    CSC 1106
+                    <span>12</span>
+                </a>
+
+                <a href="#" class="sidebar-more">
+                    View all courses →
+                </a>
+
+            </div>
+
+
+            <div class="sidebar-section">
+
+                <div class="sidebar-title">
+                    YEAR
+                </div>
+
+                <label class="checkbox-row">
+                    <input type="checkbox">
+                    <span>2026</span>
+                    <small>31</small>
+                </label>
+
+                <label class="checkbox-row">
+                    <input type="checkbox">
+                    <span>2025</span>
+                    <small>44</small>
+                </label>
+
+                <label class="checkbox-row">
+                    <input type="checkbox">
+                    <span>2024</span>
+                    <small>38</small>
+                </label>
+
+                <label class="checkbox-row">
+                    <input type="checkbox">
+                    <span>2023</span>
+                    <small>29</small>
+                </label>
+
+            </div>
+
+
+            <div class="sidebar-section">
+
+                <div class="sidebar-title">
+                    SEMESTER
+                </div>
+
+                <label class="checkbox-row">
+                    <input type="checkbox">
+                    <span>Semester 1</span>
+                </label>
+
+                <label class="checkbox-row">
+                    <input type="checkbox">
+                    <span>Semester 2</span>
+                </label>
+
+            </div>
+
+        </aside>
+
+
+        <!-- RESOURCES -->
+
+        <div class="resources">
+
+            <div class="results-header">
+
+                <strong>
+                    128 resources
+                </strong>
+
+                <span>
+                    Updated recently
+                </span>
+
+            </div>
+
+
+            <!-- RESOURCE CARD 1 -->
+
+            <article class="resource-card">
+
+                <div class="resource-icon exam">
+                    PDF
+                </div>
+
+                <div class="resource-info">
+
+                    <div class="resource-meta">
+
+                        <span class="year">
+                            2026
+                        </span>
+
+                        <span class="dot">•</span>
+
+                        <span>
+                            Test 1
+                        </span>
+
+                    </div>
+
+                    <h2>
+                        Introduction to Programming — Test 1
+                    </h2>
+
+                    <p class="course">
+                        CSC 1103
+                        <span>·</span>
+                        Introduction to Programming
+                    </p>
+
+                    <div class="resource-details">
+
+                        <span>
+                            8 pages
+                        </span>
+
+                        <span>
+                            1.2 MB
+                        </span>
+
+                        <span>
+                            Uploaded 12 Aug 2026
+                        </span>
+
+                    </div>
+
+                    <div class="uploader">
+
+                        <div class="avatar">
+                            JD
+                        </div>
+
+                        <span>
+                            Uploaded by
+                            <strong>John Doe</strong>
+                        </span>
+
+                        <span class="verified">
+                            ✓ Verified student
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="resource-actions">
+
+                    <button class="view-button">
+                        View
+                    </button>
+
+                    <button class="download-button">
+                        ↓
+                        Download
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- RESOURCE CARD 2 -->
+
+            <article class="resource-card">
+
+                <div class="resource-icon paper">
+                    PDF
+                </div>
+
+                <div class="resource-info">
+
+                    <div class="resource-meta">
+
+                        <span class="year">
+                            2025
+                        </span>
+
+                        <span class="dot">•</span>
+
+                        <span>
+                            Final Examination
+                        </span>
+
+                    </div>
+
+                    <h2>
+                        Introduction to Programming — Final Examination
+                    </h2>
+
+                    <p class="course">
+                        CSC 1103
+                        <span>·</span>
+                        Introduction to Programming
+                    </p>
+
+                    <div class="resource-details">
+
+                        <span>
+                            12 pages
+                        </span>
+
+                        <span>
+                            2.4 MB
+                        </span>
+
+                        <span>
+                            Uploaded 04 Nov 2025
+                        </span>
+
+                    </div>
+
+                    <div class="uploader">
+
+                        <div class="avatar">
+                            JM
+                        </div>
+
+                        <span>
+                            Uploaded by
+                            <strong>Jane Mugisha</strong>
+                        </span>
+
+                        <span class="verified lecturer">
+                            ✓ Verified lecturer
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="resource-actions">
+
+                    <button class="view-button">
+                        View
+                    </button>
+
+                    <button class="download-button">
+                        ↓
+                        Download
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- RESOURCE CARD 3 -->
+
+            <article class="resource-card">
+
+                <div class="resource-icon notes">
+                    PDF
+                </div>
+
+                <div class="resource-info">
+
+                    <div class="resource-meta">
+
+                        <span class="year">
+                            2026
+                        </span>
+
+                        <span class="dot">•</span>
+
+                        <span>
+                            Notes
+                        </span>
+
+                    </div>
+
+                    <h2>
+                        Introduction to Programming — Complete Notes
+                    </h2>
+
+                    <p class="course">
+                        CSC 1103
+                        <span>·</span>
+                        Introduction to Programming
+                    </p>
+
+                    <div class="resource-details">
+
+                        <span>
+                            86 pages
+                        </span>
+
+                        <span>
+                            5.8 MB
+                        </span>
+
+                        <span>
+                            Uploaded 29 Jul 2026
+                        </span>
+
+                    </div>
+
+                    <div class="uploader">
+
+                        <div class="avatar">
+                            AM
+                        </div>
+
+                        <span>
+                            Uploaded by
+                            <strong>Alex M.</strong>
+                        </span>
+
+                        <span class="verified">
+                            ✓ Verified student
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="resource-actions">
+
+                    <button class="view-button">
+                        View
+                    </button>
+
+                    <button class="download-button">
+                        ↓
+                        Download
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- RESOURCE CARD 4 -->
+
+            <article class="resource-card">
+
+                <div class="resource-icon test">
+                    PDF
+                </div>
+
+                <div class="resource-info">
+
+                    <div class="resource-meta">
+
+                        <span class="year">
+                            2024
+                        </span>
+
+                        <span class="dot">•</span>
+
+                        <span>
+                            Test 2
+                        </span>
+
+                    </div>
+
+                    <h2>
+                        Data Structures — Test 2
+                    </h2>
+
+                    <p class="course">
+                        CSC 2102
+                        <span>·</span>
+                        Data Structures and Algorithms
+                    </p>
+
+                    <div class="resource-details">
+
+                        <span>
+                            6 pages
+                        </span>
+
+                        <span>
+                            940 KB
+                        </span>
+
+                        <span>
+                            Uploaded 18 Oct 2024
+                        </span>
+
+                    </div>
+
+                    <div class="uploader">
+
+                        <div class="avatar">
+                            MK
+                        </div>
+
+                        <span>
+                            Uploaded by
+                            <strong>Michael K.</strong>
+                        </span>
+
+                        <span class="verified">
+                            ✓ Verified student
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="resource-actions">
+
+                    <button class="view-button">
+                        View
+                    </button>
+
+                    <button class="download-button">
+                        ↓
+                        Download
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PAGINATION -->
+
+            <div class="pagination">
+
+                <button disabled>
+                    ←
+                </button>
+
+                <button class="current">
+                    1
+                </button>
+
+                <button>
+                    2
+                </button>
+
+                <button>
+                    3
+                </button>
+
+                <span>...</span>
+
+                <button>
+                    12
+                </button>
+
+                <button>
+                    →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+            <strong>MakArchive</strong>
+            <span>
+                Part of the MAKCS student software ecosystem.
+            </span>
+        </div>
+
+        <div>
+            Makerere University · 2026
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
