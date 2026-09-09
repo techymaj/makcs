@@ -1,217 +1,483 @@
-# Student Software Engineering Project Initiative
+# MAKCS
 
-## Overview
+## A student-led CS ecosystem.
 
-This initiative consists of two interconnected software projects designed to give Computer Science and Software Engineering students practical experience in building, maintaining, and contributing to real-world software.
+**MAKCS** is a student-led initiative focused on learning Computer Science and Software Engineering by **building real software together**.
 
-The projects are intended to accommodate students at different skill levels—from beginners who are learning programming fundamentals to more experienced students who want to work on backend systems, APIs, databases, compilers, infrastructure, UI/UX, testing, and software architecture.
+The goal is simple:
 
-The initiative will be developed progressively alongside the Computer Science curriculum. Since students are introduced to **Python and Java as early as Year 1, Semester 1**, these projects provide an opportunity to immediately apply those skills to software that can actually be used by students.
+> **Don't wait until final year to build serious software. Learn software engineering by building it throughout your degree.**
 
-The two projects are:
+MAKCS is intended to be a place where students can start as beginners, make meaningful contributions, learn from other students, and progressively take on more complex engineering responsibilities.
 
-1. **Past Papers, Tests & Notes Platform**
-2. **Past Papers & Tests Solver**
+The progression we want to encourage is:
 
-The first project serves as the academic content repository and exposes an API that the second project can consume.
+```text
+Beginner
+   ↓
+Contributor
+   ↓
+Developer
+   ↓
+Engineer
+   ↓
+Maintainer
+```
 
----
-
-# Project 1: Past Papers, Tests & Notes Platform
-
-## Purpose
-
-A web-based academic resource platform where students can upload, discover, organize, search, and download past papers, tests, examinations, lecture notes, and other academic resources.
-
-The platform will also provide a structured database of academic questions that can eventually be consumed by the second project through an API.
-
-## Technology
-
-- **Language:** Python
-- **Framework:** Django
-- **Backend:** Django
-- **Frontend:** Django templates / Django frontend
-- **Database:** Relational database supported by Django
-- **API:** Django REST API for integration with other applications
-
-## Core Features
-
-### 1. Resource Upload
-
-Users can upload academic resources such as:
-
-- Past examination papers
-- Tests
-- Assignments
-- Lecture notes
-- Revision materials
-- Other approved academic documents
-
-Resources should contain structured metadata, including:
-
-- Course/unit
-- Course code
-- Academic year
-- Semester
-- Resource type
-- Test or examination
-- Lecturer/uploader
-- Description
-
-### 2. User Profiles
-
-The platform will have user accounts and profiles.
-
-Special consideration will be given to **verified students and lecturers**.
-
-Profiles may display:
-
-- Name
-- Role
-- Institution
-- Courses/units associated with the user
-- Resources uploaded
-- Verification status
-
-Uploader verification helps establish trust in the resources available on the platform.
-
-### 3. Site-Wide Search
-
-Users should be able to search across the entire platform.
-
-Search can include:
-
-- Course code
-- Course name
-- Year
-- Semester
-- Test/examination
-- Lecturer
-- Keywords
-- Document title
-
-### 4. Organization and Categorization
-
-Resources should be organized into a predictable hierarchy.
-
-Example:
-
-**Course → Year → Semester → Resource Type**
-
-A course could contain:
-
-- 2024
-  - Test 1
-  - Test 2
-  - Final Examination
-  - Notes
-- 2025
-  - Test 1
-  - Final Examination
-  - Notes
-- 2026
-  - Test 1
-  - Final Examination
-  - Notes
-
-### 5. Sorting and Filtering
-
-Users should be able to sort and filter resources by:
-
-- Course code
-- Course name
-- Academic year
-- Semester
-- Test
-- Examination
-- Notes
-- Uploader
-
-### 6. Download
-
-Users can download available resources.
-
-Download activity could eventually be tracked to provide useful statistics such as:
-
-- Most downloaded courses
-- Most useful resources
-- Most active contributors
-
-### 7. API
-
-The platform will expose an API for external applications.
-
-The API becomes the bridge between Project 1 and Project 2.
-
-The API could provide:
-
-- Courses
-- Questions
-- Tests
-- Examinations
-- Questions by course
-- Questions by year
-- Question metadata
-- Solutions where available
-- User/contributor information where appropriate
-
-This makes the platform more than just a website—it becomes an **academic content service** that other student projects can build upon.
+You do not need to already be an expert to participate.
 
 ---
 
-# Project 2: Past Papers & Tests Solver
+# Why MAKCS?
 
-## Purpose
+University courses teach important foundations: programming, databases, networking, algorithms, software engineering, mathematics, and more.
 
-A separate application designed to help students practice and solve questions from past papers and tests.
+But learning these subjects in isolation is different from using them to build and maintain a real system.
 
-The application consumes questions and other academic information from Project 1 through its API.
+MAKCS exists to bridge that gap.
 
-The project will particularly focus on programming-related questions and provide an environment where students can write, compile, and test their solutions.
+Instead of:
 
-## Technology
+```text
+Learn Python
+Learn Java
+Learn Databases
+Learn Git
+Learn Software Engineering
+        ↓
+      Final Year
+        ↓
+   Build a project
+```
 
-- **Primary Language:** Java
-- **Backend:** Spring Boot
-- **Frontend:** To be determined
-- **Compiler/Execution Environment:** Isolated online code execution environment
-- **API:** Consumes the API provided by Project 1
+we want:
 
-## Core Features
+```text
+Learn
+  ↓
+Build
+  ↓
+Contribute
+  ↓
+Collaborate
+  ↓
+Break things
+  ↓
+Fix them
+  ↓
+Review code
+  ↓
+Deploy
+  ↓
+Maintain
+  ↓
+Teach the next contributor
+```
 
-### 1. Question Retrieval
+The projects are therefore not just applications.
 
-The application retrieves questions from the Past Papers & Tests Platform.
+They are **learning environments**.
 
-Students should be able to select questions based on:
+Students learn by working on software that has a real purpose, with other students, using the same practices that professional software teams use.
 
-- Course
-- Course code
-- Year
-- Test
-- Examination
-- Topic
-- Difficulty
+---
 
-Example:
+# What Are We Building?
+
+MAKCS will begin with a small ecosystem of connected projects.
+
+```text
+                         MAKCS
+                           │
+          ┌────────────────┼────────────────┐
+          │                │                │
+          ↓                ↓                ↓
+     MakArchive         MakSolve         Future
+          │                │             Projects
+          │                │
+          ↓                │
+       MakOCR              │
+          │                │
+          └─────── API ────┘
+                  │
+                  ↓
+          Structured Academic
+               Resources
+```
+
+The initial ecosystem consists of:
+
+1. **MakArchive** — Academic resource repository
+2. **MakOCR** — Document processing and OCR system
+3. **MakSolve** — Interactive question-solving and programming practice platform
+
+These projects are connected, but they can be developed independently.
+
+---
+
+# 1. MakArchive
+
+**MakArchive** is an academic resource platform for discovering, contributing, organizing, and accessing academic material.
+
+The initial focus is on resources such as:
+
+* Past examination papers
+* Tests
+* Assignments
+* Lecture notes
+* Revision materials
+* Other approved academic resources
+
+The goal is to make academic resources easier to find while creating a structured foundation that other MAKCS applications can use.
+
+## Planned Features
+
+### Resource Uploading
+
+Students and other approved contributors will be able to upload resources.
+
+Resources can contain metadata such as:
+
+* Course/unit
+* Course code
+* Academic year
+* Semester
+* Resource type
+* Test/examination
+* Lecturer
+* Description
+* Uploader
+
+### User Profiles
+
+Users can have profiles containing:
+
+* Name
+* Role
+* Institution
+* Associated courses
+* Uploaded resources
+* Verification status
+
+Verification can eventually help establish trust in resources and contributors.
+
+### Search
+
+Resources should be searchable by:
+
+* Course code
+* Course name
+* Academic year
+* Semester
+* Resource type
+* Lecturer
+* Keywords
+* Document title
+
+### Organization
+
+Resources should follow a predictable structure:
+
+```text
+Course
+ └── Year
+      └── Semester
+           └── Resource Type
+```
+
+For example:
 
 ```text
 CSC 1103
-    ↓
+├── 2025
+│   ├── Test 1
+│   ├── Test 2
+│   └── Final Examination
+│
+└── 2026
+    ├── Test 1
+    ├── Test 2
+    └── Final Examination
+```
+
+### Resource Viewer
+
+MakArchive is intended to provide more than a download button.
+
+A resource can eventually be viewed as:
+
+```text
+┌──────────────────────────────────────────┐
+│ Text | Original | Compare                │
+├──────────────────────────────────────────┤
+│                                          │
+│   Structured representation              │
+│                                          │
+│   Question 1                             │
+│   Question 2                             │
+│   Question 3                             │
+│                                          │
+└──────────────────────────────────────────┘
+```
+
+The **Original** representation remains the source document.
+
+The **Text** representation is a normalized, computer-generated representation designed to make academic resources easier to read, search, process, and consume through an API.
+
+A future **Compare** mode can allow students to compare the generated representation with the original document.
+
+---
+
+# 2. MakOCR
+
+**MakOCR** is a planned document-processing and OCR project within the MakArchive ecosystem.
+
+Its purpose is to investigate how we can build our own systems for turning academic documents into structured digital information.
+
+Rather than simply depending on external OCR APIs, MAKCS can use this project as an opportunity for students to learn how OCR and document understanding actually work.
+
+The objective is **not** to immediately build a system that beats commercial OCR systems.
+
+The initial objective is much more practical:
+
+> **Build an OCR and document-understanding system that works reliably on the kinds of academic documents we actually encounter.**
+
+---
+
+## Why MakOCR?
+
+An uploaded document might look like:
+
+```text
+PDF / Image
+     ↓
+Scanned examination
+     ↓
+Pixels
+```
+
+But MakArchive and MakSolve need something much more useful:
+
+```text
+Document
+   ↓
+Text
+   ↓
+Questions
+   ↓
+Options
+   ↓
+Code
+   ↓
+Tables
+   ↓
+Equations
+   ↓
+Structured academic resource
+```
+
+MakOCR will investigate the systems required to make that transformation possible.
+
+---
+
+## Planned MakOCR Pipeline
+
+```text
+PDF / Image
+     ↓
+Preprocessing
+     ↓
+Page Detection
+     ↓
+Layout Analysis
+     ↓
+Text Detection
+     ↓
+Text Recognition
+     ↓
+Document Structure
+     ↓
+Structured Resource
+```
+
+Possible areas of research and development include:
+
+* Image preprocessing
+* Grayscale conversion
+* Thresholding
+* Noise removal
+* Morphological operations
+* Deskewing
+* Perspective correction
+* Connected components
+* Text detection
+* Character recognition
+* Word recognition
+* Sequence recognition
+* Document layout analysis
+* Table extraction
+* Code recognition
+* Mathematical expression recognition
+* Question detection
+* Option detection
+* Document structure reconstruction
+
+Handwriting recognition may be investigated later.
+
+The initial focus should be **printed academic documents**.
+
+---
+
+## MakOCR Architecture
+
+A possible architecture is:
+
+```text
+                    MakArchive
+                        │
+                        │ uploaded document
+                        ↓
+                     MakOCR
+                        │
+              ┌─────────┴─────────┐
+              ↓                   ↓
+        MakPreprocess          MakLayout
+              │                   │
+              └─────────┬─────────┘
+                        ↓
+                  MakRecognition
+                        │
+                        ↓
+                   MakDocument
+                        │
+                        ↓
+              Structured Resource
+                   │          │
+                   ↓          ↓
+              MakArchive   MakSolve
+```
+
+The system can be developed incrementally rather than attempting to solve the entire OCR problem at once.
+
+---
+
+# Structured Academic Resources
+
+One of the most important goals of MakArchive and MakOCR is to transform documents into a **standardized representation**.
+
+Instead of giving MakSolve an arbitrary PDF, the API can eventually provide structured data such as:
+
+```json
+{
+  "resource_id": "abc123",
+  "title": "Introduction to Programming — Test 1",
+  "course": {
+    "code": "CSC 1103",
+    "name": "Introduction to Programming"
+  },
+  "year": 2026,
+  "type": "test",
+  "questions": [
+    {
+      "number": 1,
+      "type": "multiple_choice",
+      "text": "What is the output of the following Java program?",
+      "content": [
+        {
+          "type": "code",
+          "language": "java",
+          "value": "int x = 10;\nSystem.out.println(x++);"
+        }
+      ],
+      "options": [
+        {
+          "label": "A",
+          "text": "10"
+        },
+        {
+          "label": "B",
+          "text": "11"
+        },
+        {
+          "label": "C",
+          "text": "9"
+        },
+        {
+          "label": "D",
+          "text": "Error"
+        }
+      ]
+    }
+  ]
+}
+```
+
+This creates a common representation that multiple applications can consume.
+
+The important distinction is:
+
+```text
+Original document
+       ↓
+   Source artifact
+
+Generated representation
+       ↓
+ Normalized structure
+
+API
+       ↓
+Shared academic data
+```
+
+The original document remains the source of truth.
+
+Computer-generated representations must therefore be treated as potentially imperfect and should be verifiable against the original.
+
+---
+
+# 3. MakSolve
+
+**MakSolve** is a planned interactive learning and problem-solving platform built on top of the academic data provided by MakArchive.
+
+Its purpose is to turn static academic resources into things students can actively practise.
+
+MakSolve will initially be particularly useful for programming-related questions.
+
+---
+
+## Planned Features
+
+### Question Retrieval
+
+Students should eventually be able to find questions by:
+
+* Course
+* Course code
+* Year
+* Semester
+* Test
+* Examination
+* Topic
+* Difficulty
+
+For example:
+
+```text
+CSC 1103
+   ↓
 2026
-    ↓
+   ↓
 Test 1
-    ↓
+   ↓
 Question 4
 ```
 
-### 2. Interactive Question Solving
+### Interactive Solving
 
-Students can open a question and solve it directly within the application.
+Students can open a question and solve it directly inside the application.
 
-For programming questions, the application provides a code editor where the student writes their solution.
-
-Example:
+For programming questions:
 
 ```java
 public class Main {
@@ -223,29 +489,21 @@ public class Main {
 }
 ```
 
-### 3. Online Compilation and Execution
+### Compilation and Execution
 
-The application compiles and executes the student's code online.
+The platform can eventually provide:
 
-The goal is to make the environment behave as closely as possible to the environment students encounter when writing programming examinations.
+* Compilation
+* Execution
+* Input
+* Output
+* Compilation errors
+* Runtime errors
+* Execution results
 
-The system should provide:
+### Automatic Testing
 
-- Compilation
-- Execution
-- Input
-- Output
-- Compilation errors
-- Runtime errors
-- Execution results
-
-### 4. Automatic Testing
-
-Where appropriate, programming questions can have predefined test cases.
-
-The student's solution can be evaluated against these test cases.
-
-Example:
+Programming questions can eventually have predefined test cases.
 
 ```text
 Input:
@@ -261,271 +519,559 @@ Result:
 PASS
 ```
 
-Multiple test cases can be used to determine whether a solution handles different inputs correctly.
+### Progress Tracking
 
-### 5. Practice and Progress
+Future versions may track:
 
-The application can eventually track a student's activity.
+* Questions attempted
+* Questions completed
+* Questions failed
+* Topics practised
+* Compilation errors
+* Successful solutions
+* Performance over time
 
-Possible features include:
-
-- Questions attempted
-- Questions completed
-- Questions failed
-- Compilation errors
-- Successful solutions
-- Topics practiced
-- Performance over time
-
-This turns the system from a simple question viewer into a **programming practice platform**.
+The goal is to turn static past papers into an interactive learning environment.
 
 ---
 
-# Relationship Between the Two Projects
+# How the Projects Work Together
 
-The two applications should remain **distinct projects**, but they are designed to work together.
-
-### Project 1
-
-**Past Papers, Tests & Notes Platform**
-
-Acts as the:
-
-> Academic content repository and API provider.
-
-### Project 2
-
-**Past Papers & Tests Solver**
-
-Acts as the:
-
-> Interactive learning and problem-solving application.
+The projects are separate, but connected.
 
 ```text
-             PROJECT 1
-┌─────────────────────────────────┐
-│ Past Papers, Tests & Notes      │
-│ Platform                        │
-│                                 │
-│ Django + Python                 │
-│                                 │
-│ • Courses                       │
-│ • Past papers                   │
-│ • Tests                         │
-│ • Examinations                  │
-│ • Notes                         │
-│ • Questions                     │
-│ • Users                         │
-│ • Uploads                       │
-│ • Search                        │
-│                                 │
-│          REST API               │
-└───────────────┬─────────────────┘
-                │
-                │ API
-                ↓
-┌─────────────────────────────────┐
-│ PROJECT 2                       │
-│                                 │
-│ Past Papers & Tests Solver      │
-│                                 │
-│ Java + Spring Boot              │
-│                                 │
-│ • Retrieve questions            │
-│ • Solve questions               │
-│ • Code editor                   │
-│ • Compile code                  │
-│ • Execute code                  │
-│ • Run test cases                │
-│ • Evaluate solutions            │
-│ • Track progress                │
-└─────────────────────────────────┘
+                ┌──────────────────────┐
+                │      MakArchive      │
+                │                      │
+                │ Academic resources   │
+                │ Search               │
+                │ Uploads              │
+                │ Viewing              │
+                └──────────┬───────────┘
+                           │
+                           ↓
+                ┌──────────────────────┐
+                │       MakOCR         │
+                │                      │
+                │ OCR                  │
+                │ Layout analysis      │
+                │ Structure extraction │
+                │ Document processing  │
+                └──────────┬───────────┘
+                           │
+                           ↓
+                ┌──────────────────────┐
+                │ Structured Resource  │
+                │                      │
+                │ Courses              │
+                │ Questions            │
+                │ Options              │
+                │ Code                 │
+                │ Tables               │
+                │ Equations            │
+                └──────────┬───────────┘
+                           │
+                           │ API
+                           ↓
+                ┌──────────────────────┐
+                │      MakSolve        │
+                │                      │
+                │ Solve questions      │
+                │ Write code           │
+                │ Compile              │
+                │ Test                 │
+                │ Track progress       │
+                └──────────────────────┘
 ```
+
+This gives MAKCS a common technical foundation.
+
+---
+
+# Technology
+
+The projects are intentionally allowed to use different technologies.
+
+## MakArchive
+
+* Python
+* Django
+* Django REST Framework
+* HTML/CSS/JavaScript
+* Relational database
+
+## MakOCR
+
+Initially:
+
+* Python
+* OpenCV
+* NumPy
+* Pillow
+* SciPy
+* Matplotlib
+
+Later:
+
+* PyTorch
+* Machine learning models
+* Computer vision models
+* Sequence recognition
+* Document understanding
+
+## MakSolve
+
+* Java
+* Spring Boot
+* REST API
+* Database
+* Web-based code editor
+* Isolated code execution environment
+
+The exact technology stack can evolve as contributors learn and the projects grow.
 
 ---
 
 # Development Philosophy
 
-The projects are intentionally designed to grow with the students developing them.
+MAKCS is designed around **learning by building**.
 
-A beginner should be able to contribute something meaningful without needing to understand the entire system.
+A contributor should not need to understand the entire system before making their first contribution.
 
-Beginners can work on:
+A beginner might start with:
 
-- Django models
-- Basic CRUD functionality
-- HTML/CSS
-- Forms
-- Simple API endpoints
-- Java classes
-- Unit tests
-- Documentation
+* Documentation
+* HTML/CSS
+* Simple UI changes
+* Django models
+* CRUD functionality
+* Basic Java classes
+* Unit tests
+* Bug fixes
+* Small GitHub issues
 
-As students become more experienced, they can take on increasingly complex areas such as:
+As they gain experience, they can move into:
 
-- REST API architecture
-- Authentication and authorization
-- Database optimization
-- Search systems
-- File storage
-- Spring Boot services
-- Code execution infrastructure
-- Sandboxing
-- Automated testing
-- CI/CD
-- Cloud deployment
-- Security
-- System architecture
-- Monitoring and observability
+* REST APIs
+* Authentication
+* Database design
+* Search
+* File storage
+* Backend architecture
+* Computer vision
+* Machine learning
+* OCR
+* Document processing
+* Spring Boot services
+* Code execution
+* Testing infrastructure
+* CI/CD
+* Deployment
+* Security
+* System architecture
+* Monitoring and observability
 
-This creates a natural progression from **learning programming → contributing to a project → working in a software engineering team → designing production-quality systems**.
+The important part is that **the project grows with its contributors**.
 
 ---
 
-# Why These Projects?
+# What You Can Learn
 
-The objective is not simply to create two applications.
+Working on MAKCS can provide practical experience with:
 
-The larger objective is to create an environment where Computer Science and Software Engineering students can gain practical experience by working together on software that has a real purpose.
+### Software Development
 
-Students can learn:
+* Python
+* Java
+* Django
+* Spring Boot
+* HTML/CSS/JavaScript
+* REST APIs
+* Databases
 
-- Version control
-- Git and GitHub workflows
-- Collaborative development
-- Code reviews
-- Issue tracking
-- Agile development
-- Testing
-- Documentation
-- API development
-- Database design
-- Backend development
-- Frontend development
-- Deployment
-- Software architecture
-- Security
-- Team communication
+### Software Engineering
 
-The projects therefore become a practical complement to the university curriculum.
+* Git
+* GitHub
+* Branching
+* Pull requests
+* Code reviews
+* Issue tracking
+* Testing
+* Documentation
+* CI/CD
+* Deployment
+* Security
+* Software architecture
 
-Instead of learning Python, Java, databases, networking, software engineering, and other subjects in isolation, students can progressively apply those concepts to a common software ecosystem.
+### Computer Science
+
+* Algorithms
+* Data structures
+* Databases
+* Networking
+* Operating systems
+* Compilers
+* Computer vision
+* Machine learning
+* Natural language processing
+* Information retrieval
+
+### Research
+
+MAKCS can also provide opportunities for students who are interested in research.
+
+For example:
+
+* OCR accuracy
+* Document layout analysis
+* Mathematical expression recognition
+* Academic document datasets
+* Computer vision
+* Machine learning
+* Search and information retrieval
+* Educational technology
+
+The projects can therefore become both **engineering projects and research platforms**.
+
+---
+
+# Who Can Contribute?
+
+Everyone interested in building and learning.
+
+You might be:
+
+* A beginner learning your first programming language
+* A student comfortable with Python
+* A Java developer
+* Interested in machine learning
+* Interested in computer vision
+* Interested in UI/UX
+* Interested in databases
+* Interested in DevOps
+* Interested in testing
+* Interested in documentation
+* Interested in research
+* Interested in software architecture
+
+You do **not** need to know everything.
+
+You need to be willing to learn, contribute, ask questions, and work with other people.
+
+---
+
+# How to Contribute
+
+The intended contribution path is:
+
+```text
+Find an issue
+     ↓
+Understand the problem
+     ↓
+Create a branch
+     ↓
+Make your changes
+     ↓
+Test your changes
+     ↓
+Open a Pull Request
+     ↓
+Code review
+     ↓
+Improve
+     ↓
+Merge
+```
+
+We want contributors to learn the actual workflow used by collaborative software teams.
+
+---
+
+## Good First Contributions
+
+Beginners can start with issues labelled:
+
+```text
+good first issue
+beginner
+documentation
+frontend
+python
+java
+```
+
+Other areas will include:
+
+```text
+django
+spring-boot
+machine-learning
+computer-vision
+ocr
+database
+testing
+devops
+ui/ux
+research
+```
+
+The objective is not to throw a beginner into a complicated codebase.
+
+The objective is to give them a small problem they can understand, solve, and learn from.
+
+---
+
+# Becoming a Maintainer
+
+MAKCS is intended to be long-running.
+
+Students should not simply build a project and abandon it when a semester ends.
+
+Instead:
+
+```text
+Student joins
+     ↓
+Learns
+     ↓
+Contributes
+     ↓
+Becomes experienced
+     ↓
+Reviews other contributions
+     ↓
+Maintains part of the project
+     ↓
+Teaches new contributors
+```
+
+This creates continuity between generations of students.
+
+A student who joins as a beginner can eventually become one of the people responsible for helping the next group of beginners.
+
+---
+
+# Development Roadmap
+
+The roadmap is intentionally flexible.
+
+## Phase 1 — MAKCS Foundations
+
+* Establish repository structure
+* Define contribution workflow
+* Create project documentation
+* Set up issue tracking
+* Establish coding standards
+* Establish contribution guidelines
+
+## Phase 2 — MakArchive
+
+Build the first usable version:
+
+* User accounts
+* Courses
+* Resource uploads
+* Resource downloads
+* Resource metadata
+* Basic search
+* Basic filtering
+* Resource viewer
+* Database structure
+
+## Phase 3 — MakArchive API
+
+Build the API layer:
+
+* Course endpoints
+* Resource endpoints
+* Question endpoints
+* Filtering
+* Authentication
+* API documentation
+
+## Phase 4 — MakOCR
+
+Begin document processing research:
+
+* Image preprocessing
+* Thresholding
+* Noise removal
+* Deskewing
+* Text detection
+* Character recognition
+* Layout detection
+* Question extraction
+* Structured document generation
+
+Later:
+
+* Tables
+* Code
+* Mathematics
+* Advanced document understanding
+
+## Phase 5 — MakSolve
+
+Begin the solver platform:
+
+* Spring Boot backend
+* API integration
+* Question retrieval
+* Question interface
+* Code editor
+* Compilation
+* Execution
+
+## Phase 6 — Automated Evaluation
+
+Add:
+
+* Test cases
+* Automatic evaluation
+* Result reporting
+* Submission history
+* Error reporting
+
+## Phase 7 — Student Platform
+
+Expand the ecosystem with:
+
+* Student profiles
+* Progress tracking
+* Statistics
+* Contributor profiles
+* Verification
+* Better search
+* Recommendations
+* Feedback and discussion
+
+## Phase 8 — Production Engineering
+
+Introduce increasingly advanced engineering practices:
+
+* Automated testing
+* CI/CD
+* Containerization
+* Deployment
+* Monitoring
+* Security hardening
+* Performance optimization
+* Code review processes
+* Documentation
+* Observability
 
 ---
 
 # Long-Term Vision
 
-The two initial projects can eventually become the foundation for a larger collection of student-built software.
+MAKCS should not remain limited to these three projects.
+
+MakArchive, MakOCR, and MakSolve are intended to form the beginning of a larger student software ecosystem.
 
 ```text
-                    Student Software Ecosystem
-                              │
-             ┌────────────────┼────────────────┐
-             │                │                │
-             ↓                ↓                ↓
-       Academic        Question/Solver    Other Student
-       Repository        Platform           Projects
-             │                │
-             └─────── API ───┘
-                      │
-                      ↓
-              Shared Academic
-                   Data
+                         MAKCS
+                           │
+          ┌────────────────┼─────────────────┐
+          │                │                 │
+          ↓                ↓                 ↓
+     MakArchive         MakSolve       Future Projects
+          │
+          ↓
+       MakOCR
+          │
+          ↓
+   Structured Data
+          │
+          └──────────────┬───────────────┐
+                         ↓               ↓
+                    Applications     Research
 ```
 
-The system can evolve as students progress through the course.
+As students identify problems around them, new projects can be added to the ecosystem.
 
-New students can join existing projects, learn from the students who came before them, and eventually become contributors, maintainers, or project leads.
-
-The result is intended to be a **long-running student software engineering initiative**, rather than a one-semester assignment.
+The important thing is that projects should provide opportunities to learn and practise real engineering.
 
 ---
 
-# Initial Development Roadmap
+# The Core Principle
 
-## Phase 1 — Foundations
+> **Build software while learning software engineering.**
 
-Build the minimum viable version of Project 1:
+MAKCS is not about waiting until you are good enough to contribute.
 
-- Django project
-- User accounts
-- Courses
-- Resource uploads
-- Resource downloads
-- Basic categorization
-- Basic search
-- Basic frontend
+It is about contributing, learning, becoming better, and eventually helping others do the same.
 
-## Phase 2 — API
+The goal is to create a student engineering culture where:
 
-Introduce the API layer:
+```text
+Students don't just learn about software.
 
-- Course endpoints
-- Resource endpoints
-- Question endpoints
-- Filtering
-- Authentication
-- API documentation
+They build it.
 
-## Phase 3 — Solver
+They don't just build it.
 
-Begin Project 2:
+They maintain it.
 
-- Spring Boot backend
-- API integration
-- Question retrieval
-- Question interface
-- Java code editor
-- Compilation
-- Execution
+They don't just maintain it.
 
-## Phase 4 — Automated Evaluation
-
-Add:
-
-- Test cases
-- Automatic evaluation
-- Results
-- Error reporting
-- Submission history
-
-## Phase 5 — Student Platform
-
-Expand both systems with:
-
-- Student profiles
-- Progress tracking
-- Statistics
-- Contributions
-- Verification
-- Better search
-- Recommendations
-- Discussion/feedback features
-
-## Phase 6 — Production Engineering
-
-Introduce more advanced engineering practices:
-
-- Automated testing
-- CI/CD
-- Containerization
-- Deployment
-- Monitoring
-- Security hardening
-- Performance optimization
-- Documentation
-- Code review processes
+They teach others to build it.
+```
 
 ---
 
-# Core Principle
+# Repository Structure
 
-**Build software while learning software engineering.**
+As the ecosystem grows, the repository can evolve toward a structure such as:
 
-The projects should not require students to already be experts. Instead, they should provide a place where students can start with what they know, contribute at their current level, learn from other contributors, and progressively take on more difficult engineering problems.
+```text
+makcs/
+├── README.md
+├── CONTRIBUTING.md
+├── CODE_OF_CONDUCT.md
+├── docs/
+│
+├── makarchive/
+│   ├── backend/
+│   ├── frontend/
+│   └── ...
+│
+├── makocr/
+│   ├── preprocessing/
+│   ├── detection/
+│   ├── recognition/
+│   ├── document/
+│   ├── math/
+│   ├── models/
+│   ├── datasets/
+│   ├── experiments/
+│   └── tests/
+│
+└── maksolve/
+    ├── backend/
+    ├── frontend/
+    └── ...
+```
 
-The first project establishes the **academic data and content infrastructure**.
+The exact structure is expected to change as the projects mature.
 
-The second project uses that infrastructure to create an **interactive learning and programming practice environment**.
+---
 
-Together, they provide a practical foundation for students to learn not only how to write code, but how to **build and maintain real software as a team**.
+# Join the Project
+
+If you are a student interested in building software, learning software engineering, or contributing to any of the projects, you are welcome.
+
+You do not need to already know everything.
+
+You can start with what you know and learn the rest along the way.
+
+**Start by exploring the repository, looking through the issues, and finding an area you want to learn about.**
+
+---
+
+## MAKCS
+
+**A student-led CS ecosystem.**
+
+> **Learn. Build. Contribute. Maintain.**
